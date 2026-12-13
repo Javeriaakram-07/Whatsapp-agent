@@ -1,0 +1,144 @@
+text,intent
+hi,inquiry
+assalam o alaikum,inquiry
+aoa kya available hai,inquiry
+do you have black kurtas,inquiry
+kurta milega?,inquiry
+new collection dikhayein,inquiry
+what sizes do you have,inquiry
+medium size hai?,inquiry
+red color mein hai kya,inquiry
+delivery karachi hoti hai?,inquiry
+cod available hai,inquiry
+kapra konsa hai,inquiry
+is this lawn or cotton,inquiry
+winter collection aa gayi?,inquiry
+shawl hai aap ke paas,inquiry
+catalog bhej dein,inquiry
+return policy kya hai,inquiry
+delivery kitne din mein hoti hai,inquiry
+کیا یہ دستیاب ہے,inquiry
+آپ کے پاس کون سے رنگ ہیں,inquiry
+price?,price
+kitne ka hai,price
+kitnay ki hai ye,price
+black kurta price,price
+qeemat kya hai,price
+how much is this,price
+rate batayein,price
+prise plz,price
+pp,price
+kitne paise,price
+delivery charges kitne hain,price
+2 suits kitne ke honge,price
+last price kya hai,price
+koi discount hai?,price
+shawl ka rate,price
+what does the blue shirt cost,price
+price kia ha,price
+total kitna banay ga,price
+اس کی قیمت کیا ہے,price
+یہ کتنے کا ہے,price
+order karna hai,order
+mujhe 2 black kurtay chahiye,order
+i want to order,order
+ye wala bhej dein,order
+book kar dein,order
+confirm my order,order
+1 medium shawl send kar do,order
+mujhe ye lena hai,order
+buy 3 shirts,order
+ordr krna h,order
+ek lawn suit bhej dain,order
+i'll take the red one,order
+pack kar dein 2 piece,order
+haan confirm hai,order
+cash on delivery pe bhej dein,order
+need 4 kurtas size large,order
+ye final kar dein,order
+add one more to my order,order
+مجھے آرڈر کرنا ہے,order
+دو سوٹ بھیج دیں,order
+mera order kahan hai,status
+order status,status
+where is my parcel,status
+parcel kab aaye ga,status
+abhi tak nahi mila,status
+tracking number dein,status
+has my order shipped,status
+kab tak pohnchay ga,status
+order dispatch hua?,status
+3 din ho gaye parcel nahi aya,status
+any update on my order,status
+delivery kab hogi meri,status
+rider kab aye ga,status
+mera saman kidhar hai,status
+track my order,status
+kal order kiya tha kya bana,status
+parcel rasta mein hai?,status
+when will i receive it,status
+میرا آرڈر کہاں ہے,status
+پارسل کب آئے گا,status
+kapra kharab nikla,complaint
+suit phata hua hai,complaint
+wrong item received,complaint
+size galat bheja hai,complaint
+very bad quality,complaint
+color bilkul different hai,complaint
+i am not happy,complaint
+bohat ghatiya service,complaint
+aap log reply nahi karte,complaint
+stitching kharab hai,complaint
+damaged parcel mila,complaint
+ye wo nahi jo tasveer mein tha,complaint
+rider ne badtameezi ki,complaint
+daagh laga hua hai,complaint
+you sent only one piece,complaint
+fraud kar rahe hain aap,complaint
+buttons tootay huay hain,complaint
+worst experience,complaint
+کپڑا خراب ہے,complaint
+غلط چیز بھیجی ہے,complaint
+paise wapas karein,refund
+i want a refund,refund
+refund chahiye,refund
+return karna hai ye,refund
+money back,refund
+mera payment wapas dein,refund
+cancel karein aur paise lautayein,refund
+exchange nahi paise chahiye,refund
+how do i get my money back,refund
+ye wapas lay lein aur raqam dein,refund
+refnd plz,refund
+amount return kab hoga,refund
+"i am returning this, refund me",refund
+advance wapas karo,refund
+double payment kat gayi wapas karein,refund
+please reimburse me,refund
+paisay waps chahiyen,refund
+refund kab milega,refund
+مجھے پیسے واپس چاہیے,refund
+رقم واپس کریں,refund
+ok,other
+haan,other
+ji,other
+yes,other
+no,other
+hi,other
+hello,other
+thanks,other
+shukriya,other
+bye,other
+acha theek hai,other
+javeria akram,other
+my name is ali,other
+sara khan,other
+house 12 street 4 johar town lahore,other
+court street sant nagar lahore,other
+girls hostel gulberg lahore,other
+model town lahore,other
+cod,other
+cash on delivery,other
+small size 2,other
+medium,other
+size large,other

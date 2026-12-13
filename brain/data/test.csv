@@ -1,0 +1,25 @@
+text,intent
+koi sasti shirt hai?,inquiry
+do u ship to multan,inquiry
+xl available hy,inquiry
+green wala stock mein hai,inquiry
+kitny ka suit ha,price
+cost of the shawl,price
+charges bata dein,price
+ye kurta kitnay mein dein gay,price
+mujhay 1 chaye black,order
+send me two of these,order
+order likh lein,order
+yehi wala de dein,order
+order kb milay ga,status
+is it dispatched,status
+parcel nhi pohncha abi tak,status
+tracking plz,status
+maal kharab bheja,complaint
+this is torn,complaint
+bilkul bekar cheez,complaint
+ghalat size aa gaya,complaint
+mjhe paisay wapis dein,refund
+refund my amount,refund
+wapsi karni hai paise ki,refund
+return and give money back,refund
