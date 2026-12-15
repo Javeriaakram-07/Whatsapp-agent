@@ -1,0 +1,21 @@
+id,name,category,sizes,price,stock,description
+N001,Cotton Kurta (Women),Women,S|M|L|XL,2200,14,"Stitched plain cotton kurta, straight cut, colours: white, sky blue, mint."
+N002,Lawn 3-Piece Suit,Women,Unstitched,4200,10,Printed lawn shirt with printed lawn trouser and chiffon dupatta. Summer fabric.
+N003,Embroidered Chiffon Kurti,Women,S|M|L,3300,6,"Chiffon kurti with hand embroidery on neck and sleeves, party wear."
+N004,Cotton Shalwar Kameez (Men),Men,S|M|L|XL,3800,12,"Wash and wear cotton shalwar kameez, colours: white, black, grey."
+N005,Printed Lawn Dupatta,Women,Free,1200,20,Soft printed lawn dupatta 2.5 metres.
+N006,Straight Trouser,Women,S|M|L,1300,18,"Stretchable cotton straight trouser, colours: black, white, beige."
+N007,Girls Frock,Kids,2Y|4Y|6Y|8Y,1800,9,Cotton frock for girls with lace border.
+N008,Boys Kurta Pajama,Kids,2Y|4Y|6Y|8Y,2000,8,"Cotton kurta pajama set for boys, Eid collection."
+N009,Winter Khaddar Suit 3-Piece,Women,Unstitched,5200,7,"Khaddar shirt, trouser and wool shawl, warm winter fabric."
+N010,Pashmina Shawl,Women,Free,3600,5,"Soft pashmina shawl, colours: maroon, black, camel."
+N011,Embroidered Abaya,Women,52|54|56,6500,4,Black abaya with embroidered sleeves and matching scarf.
+N012,Silk Hijab,Women,Free,900,25,Silk hijab 36x72 inch wrinkle resistant.
+N013,Denim Jacket,Unisex,S|M|L|XL,4800,6,"Blue denim jacket with front buttons, unisex fit."
+N014,Casual T-Shirt (Men),Men,S|M|L|XL,1500,22,"Round neck cotton t-shirt, colours: black, navy, olive."
+N015,Palazzo Pants,Women,S|M|L,1600,11,Flowy cotton palazzo pants with elastic waist.
+N016,Formal Waistcoat (Men),Men,M|L|XL,4500,3,Black formal waistcoat for weddings and events.
+N017,Cotton Pajama Set,Unisex,S|M|L|XL,2500,13,"Night suit, soft cotton shirt and pajama."
+N018,Wool Sweater,Unisex,S|M|L|XL,4000,0,Warm wool sweater round neck. Currently out of stock.
+N019,Kids Winter Hoodie,Kids,4Y|6Y|8Y|10Y,2700,10,Fleece hoodie with front pocket for boys and girls.
+N020,Festive Sharara Set,Women,S|M|L,8900,2,"Embroidered kameez with sharara and net dupatta, wedding wear."
